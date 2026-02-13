@@ -34,6 +34,14 @@ body {
   color: black;
 }
 
+.steps_list_item {
+  font-weight: bold;
+}
+
+.steps_list_item span {
+  font-weight: normal;
+}
+
 .home_button {
   margin-top: 18px;
   width: 100px;
